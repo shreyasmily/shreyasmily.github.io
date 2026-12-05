@@ -84,19 +84,19 @@ a:hover {
 }
 
 .avatar {
-  width: 160px;
+  width: 220px;
   height: auto;
   border-radius: 8px;
   flex-shrink: 0;
 }
 
-@media (max-width: 560px) {
+@media (max-width: 640px) {
   .hero {
     flex-direction: column-reverse;
   }
 
   .avatar {
-    width: 120px;
+    width: 160px;
   }
 }
 
